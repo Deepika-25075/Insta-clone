@@ -1,0 +1,138 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://i.pravatar.cc/150?img=1"
+      },
+      "image": "https://picsum.photos/500/500?random=1",
+      "caption": "Beautiful sunset 🌅 #nature #peace",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot 😍"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "jane_smith",
+        "profile_pic": "https://i.pravatar.cc/150?img=2"
+      },
+      "image": "https://picsum.photos/500/500?random=2",
+      "caption": "Coffee vibes ☕ #morning",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Need this right now 😄"
+        }
+      ],
+      "timestamp": "2025-02-12T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "travel_guru",
+        "profile_pic": "https://i.pravatar.cc/150?img=3"
+      },
+      "image": "https://picsum.photos/500/500?random=3",
+      "caption": "Exploring the mountains 🏔️ #travel",
+      "likes": 342,
+      "comments": [
+        {
+          "user": "jane_smith",
+          "comment": "This looks unreal!"
+        },
+        {
+          "user": "adventure_king",
+          "comment": "Adding to my bucket list 🔥"
+        }
+      ],
+      "timestamp": "2025-02-13T18:45:00Z"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "image": "https://picsum.photos/100/100?random=11"
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "image": "https://picsum.photos/100/100?random=12"
+    },
+    {
+      "id": 3,
+      "username": "travel_guru",
+      "image": "https://picsum.photos/100/100?random=13"
+    }
+  ],
+
+  "suggestions": [
+    {
+      "id": 201,
+      "username": "fitness_pro",
+      "profile_pic": "https://i.pravatar.cc/150?img=4",
+      "isFollowing": false
+    },
+    {
+      "id": 202,
+      "username": "foodie_life",
+      "profile_pic": "https://i.pravatar.cc/150?img=5",
+      "isFollowing": false
+    },
+    {
+      "id": 203,
+      "username": "travel_with_anna",
+      "profile_pic": "https://i.pravatar.cc/150?img=6",
+      "isFollowing": false
+    }
+  ],
+
+  "profile": {
+    "id": 101,
+    "username": "john_doe",
+    "full_name": "John Doe",
+    "bio": "Photographer | Traveler 🌍 | Coffee Lover ☕",
+    "profile_pic": "https://i.pravatar.cc/150?img=1",
+    "followers": 2450,
+    "following": 180,
+    "posts_count": 3,
+    "website": "https://johndoe.dev",
+    "location": "New York, USA",
+    "is_verified": false,
+    "joined": "2023-06-15T10:00:00Z",
+
+    "highlights": [
+      {
+        "id": 1,
+        "title": "Travel",
+        "cover": "https://picsum.photos/100/100?random=21"
+      },
+      {
+        "id": 2,
+        "title": "Food",
+        "cover": "https://picsum.photos/100/100?random=22"
+      },
+      {
+        "id": 3,
+        "title": "Moments",
+        "cover": "https://picsum.photos/100/100?random=23"
+      }
+    ]
+  }
+}

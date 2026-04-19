@@ -1,0 +1,47 @@
+.w-20{
+  width: 20%;
+}
+.w-30{
+  width: 30%;
+}
+.logo-txt{
+  width: 40%;
+}
+.story{
+  width: 100%;
+  height: 60px;
+  background-color: #eee;
+  margin-bottom: 20px;
+}
+.dp{
+  height: 20px;
+}
+.post-img{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+.container {
+  max-width: 450px;
+  margin: 45px auto;
+}
+.suggestions {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 16px;
+}
+.suggestions .dp{
+  margin-top: 0px !important;
+}
+.gradient-border{
+  width: 45px; 
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
